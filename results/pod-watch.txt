@@ -1,0 +1,16 @@
+COMMAND
+kubectl get pods -w
+
+OBSERVED OUTPUT
+NAME                        READY   STATUS              RESTARTS   AGE
+node-app-6644fdb5df-6r52h   1/1     Running             0          15m
+node-app-6644fdb5df-jwp4c   1/1     Running             0          15m
+node-app-6644fdb5df-d9d2z   0/1     Pending             0          0s
+node-app-6644fdb5df-4l5lz   0/1     Pending             0          0s
+node-app-6644fdb5df-d9d2z   0/1     ContainerCreating   0          0s
+node-app-6644fdb5df-4l5lz   0/1     ContainerCreating   0          0s
+node-app-6644fdb5df-4l5lz   1/1     Running             0          1s
+node-app-6644fdb5df-d9d2z   1/1     Running             0          1s
+node-app-6644fdb5df-8jbss   0/1     Pending             0          0s
+node-app-6644fdb5df-8jbss   0/1     ContainerCreating   0          0s
+node-app-6644fdb5df-8jbss   1/1     Running             0          1s

@@ -1,0 +1,49 @@
+COMMAND
+hey -z 2m -c 50 http://localhost:3000/work
+
+OBSERVED OUTPUT
+Summary:
+  Total:        125.1970 secs
+  Slowest:      19.3546 secs
+  Fastest:      0.0977 secs
+  Average:      2.9148 secs
+  Requests/sec: 6.9331
+
+  Total data:   34155 bytes
+  Size/request: 55 bytes
+
+Response time histogram:
+  0.098 [1]     |
+  2.023 [234]   |■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  3.949 [336]   |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  5.875 [10]    |■
+  7.800 [11]    |■
+  9.726 [6]     |■
+  11.652 [5]    |■
+  13.578 [9]    |■
+  15.503 [5]    |
+  17.429 [3]    |
+  19.355 [1]    |
+
+Latency distribution:
+  10%% in 0.9073 secs
+  25%% in 1.5042 secs
+  50%% in 3.0994 secs
+  75%% in 3.2053 secs
+  90%% in 3.2927 secs
+  95%% in 7.7214 secs
+  99%% in 14.7819 secs
+
+Details (average, fastest, slowest):
+  DNS+dialup:   0.0005 secs, 0.0000 secs, 0.0090 secs
+  DNS-lookup:   0.0002 secs, 0.0000 secs, 0.0074 secs
+  req write:    0.0000 secs, 0.0000 secs, 0.0004 secs
+  resp wait:    2.8683 secs, 0.0976 secs, 19.3456 secs
+  resp read:    0.0001 secs, 0.0000 secs, 0.0012 secs
+
+Status code distribution:
+  [200] 621 responses
+
+Error distribution:
+  [36]  Get "http://localhost:3000/work": EOF
+  [211] Get "http://localhost:3000/work": context deadline exceeded (Client.Timeout exceeded while awaiting headers)

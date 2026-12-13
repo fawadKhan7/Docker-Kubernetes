@@ -1,0 +1,10 @@
+COMMAND
+kubectl get hpa -w
+
+OBSERVED OUTPUT
+NAME           REFERENCE             TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+node-app-hpa   Deployment/node-app   cpu: 1%/50%   2         5         2          104s
+node-app-hpa   Deployment/node-app   cpu: 102%/50%  2         5         2          105s
+node-app-hpa   Deployment/node-app   cpu: 102%/50%  2         5         4          2m
+node-app-hpa   Deployment/node-app   cpu: 102%/50%  2         5         5          2m15s
+node-app-hpa   Deployment/node-app   cpu: 250%/50%  2         5         5          2m45s

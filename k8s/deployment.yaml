@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: node-app
+  labels:
+    app: node-app
+spec:
+  # Kubernetes should keep two application Pods running initially.
+  replicas: 2
+  selector:
+    matchLabels:
+      app: node-app
+  template:
+    metadata:
+      labels:
+        app: node-app
+    spec:
+      containers:
+        - name: node-app
+          image: my-node-app:v1
+          # The image is loaded into Minikube locally; do not pull it from a registry.
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 3000
+          resources:
+            # HPA CPU utilization is calculated relative to this CPU request.
+            requests:
+              cpu: "100m"
+              memory: "64Mi"
+            # The container cannot use more than these configured limits.
+            limits:
+              cpu: "500m"
+              memory: "256Mi"

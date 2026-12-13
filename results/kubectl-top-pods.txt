@@ -1,0 +1,10 @@
+COMMAND
+kubectl top pods
+
+OBSERVED OUTPUT
+NAME                        CPU(cores)   MEMORY(bytes)
+node-app-6644fdb5df-4l5lz   3m           12Mi
+node-app-6644fdb5df-6r52h   500m         19Mi
+node-app-6644fdb5df-8jbss   4m           12Mi
+node-app-6644fdb5df-d9d2z   3m           12Mi
+node-app-6644fdb5df-jwp4c   1m           12Mi
