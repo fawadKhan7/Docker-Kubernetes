@@ -1,3 +1,3 @@
-# Captured experiment output
+# Captured output
 
-These files preserve the terminal output shared during the experiment. They are historical observations, not live measurements. Interpretation and limitations are documented in [../docs/experiment-results.md](../docs/experiment-results.md).
+Terminal output from the run. The short version is in the repository README.
